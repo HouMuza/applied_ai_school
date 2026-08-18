@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Trained artifacts / local secrets -- not source content
+03-ai-engineering/modules/topic-5-fine-tuning-and-model-adaptation/notebooks/ticket_classifier_lora/
+.env

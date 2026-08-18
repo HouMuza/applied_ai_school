@@ -13,12 +13,20 @@ AI Foundations  ->  Applied AI     ->  AI Engineering
 Use AI              Build with AI      Engineer AI
 ```
 
-## Structure
+No coding in this level — every module is a written lesson guide plus a
+practical worksheet, meant to be worked through with whatever AI
+assistant you have access to and discussed live.
 
-Course content lives in [`modules/`](modules/), organized as one folder
-per module/week. See [`modules/README.md`](modules/README.md) for the
-layout convention once the curriculum is added.
+## Modules
+
+| Module | Topic |
+|---|---|
+| [`topic-1-understanding-modern-ai/`](modules/topic-1-understanding-modern-ai/) | AI/ML/DL, generative AI, how LLMs work conceptually, hallucination |
+| [`topic-2-working-effectively-with-ai/`](modules/topic-2-working-effectively-with-ai/) | Instructions/context/constraints, few-shot prompting, structured output |
+| [`topic-3-applying-ai-to-real-work/`](modules/topic-3-applying-ai-to-real-work/) | Good AI use cases, augmentation vs. automation, human-in-the-loop |
+| [`topic-4-responsible-ai-and-final-project/`](modules/topic-4-responsible-ai-and-final-project/) | Hallucination/bias/privacy/prompt injection, final project |
 
 ## Status
 
-Scaffolding only — curriculum and content to be added.
+Topics 1-4 built: each has a lesson guide (`README.md`) and a practical
+worksheet.
