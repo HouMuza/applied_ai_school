@@ -13,9 +13,15 @@ AI Foundations  ->  Applied AI     ->  AI Engineering
 Use AI              Build with AI      Engineer AI
 ```
 
-No coding in this level, every module is a written lesson guide plus a
-practical worksheet, meant to be worked through with whatever AI
-assistant you have access to and discussed live.
+No coding in this level: every module is a written lesson guide plus a
+practical worksheet, meant to be worked through with whatever AI assistant
+you have access to and discussed live.
+
+## Start here: the book
+
+**[`book/`](book/)** is the actual textbook for this level: five chapters,
+written to be read start to finish, modeled after Houston's *Practical
+LLMOps Deep Dive*. Start with [`book/README.md`](book/README.md).
 
 ## Modules
 
@@ -26,7 +32,11 @@ assistant you have access to and discussed live.
 | [`topic-3-applying-ai-to-real-work/`](modules/topic-3-applying-ai-to-real-work/) | Good AI use cases, augmentation vs. automation, human-in-the-loop |
 | [`topic-4-responsible-ai-and-final-project/`](modules/topic-4-responsible-ai-and-final-project/) | Hallucination/bias/privacy/prompt injection, final project |
 
+Each module's `README.md` is a shorter lesson guide covering the same
+ground as its book chapter; the book is the deeper version, the module is
+the quick-reference version. Each module also has a practical worksheet.
+
 ## Status
 
-Topics 1-4 built: each has a lesson guide (`README.md`) and a practical
-worksheet.
+Book: all 5 chapters + 2 appendices written. Modules: Topics 1-4 built,
+each with a lesson guide and a practical worksheet.
