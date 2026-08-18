@@ -25,7 +25,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Every notebook loads `Qwen/Qwen2.5-0.5B-Instruct` from Hugging Face — a
+Every notebook loads `Qwen/Qwen2.5-0.5B-Instruct` from Hugging Face, a
 small, open-weight, Apache-licensed instruct model, chosen so the whole
 level runs offline and free, with no API key required. The exact same
 model is reused in the AI Engineering level, where its architecture
@@ -33,7 +33,7 @@ model is reused in the AI Engineering level, where its architecture
 
 **macOS note**: notebooks that combine `sentence-transformers` and a
 `transformers` causal LM in one process set `KMP_DUPLICATE_LIB_OK=TRUE`
-internally to avoid a known Apple Silicon OpenMP crash — no action
+internally to avoid a known Apple Silicon OpenMP crash, no action
 needed, just don't remove those lines if you're editing a notebook.
 
 ## Modules

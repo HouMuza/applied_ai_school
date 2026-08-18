@@ -13,7 +13,7 @@ AI Foundations  ->  Applied AI     ->  AI Engineering
 Use AI              Build with AI      Engineer AI
 ```
 
-No coding in this level — every module is a written lesson guide plus a
+No coding in this level, every module is a written lesson guide plus a
 practical worksheet, meant to be worked through with whatever AI
 assistant you have access to and discussed live.
 

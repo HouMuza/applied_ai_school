@@ -21,16 +21,14 @@ and exactly how/when does a human check it? (Topic 4, Lesson 4.)
 
 ## 4. The risks
 
-Walk through each relevant risk from this topic — hallucination, bias,
-privacy, prompt injection, copyright/confidentiality/data protection —
-and state plainly whether it applies here, and if so, what you'd do
+Walk through each relevant risk from this topic, hallucination, bias,
+privacy, prompt injection, copyright/confidentiality/data protection, and state plainly whether it applies here, and if so, what you'd do
 about it. It's fine, and often correct, to say a risk doesn't apply.
 
 ## 5. How you'd measure success
 
 What tells you this solution is actually working, beyond "it feels
-faster"? Be specific — a number, a rate, a before/after comparison —
-even if you can't measure it precisely yet.
+faster"? Be specific (a number, a rate, a before/after comparison) even if you can't measure it precisely yet.
 
 ## Present at the live session
 

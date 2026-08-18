@@ -16,7 +16,7 @@ Use AI              Build with AI      Engineer AI
 
 ## Setup
 
-Uses the same shared venv as Applied AI — see the repo root
+Uses the same shared venv as Applied AI: see the repo root
 `requirements.txt`. Every notebook here reuses
 `Qwen/Qwen2.5-0.5B-Instruct` (introduced in Applied AI), now opened up
 directly: its architecture, its attention mechanism, its KV cache.
@@ -24,7 +24,7 @@ directly: its architecture, its attention mechanism, its KV cache.
 **A CPU performance note**: forward passes (inference, generation,
 inspection) are fast on CPU. A *backward* pass (training/fine-tuning)
 on this model has a real fixed cost of tens of seconds per step in this
-environment, regardless of batch size — Topic 5's fine-tuning demo is
+environment, regardless of batch size. Topic 5's fine-tuning demo is
 scaled down accordingly (a handful of examples, few epochs) to keep
 total runtime to a few minutes. A GPU removes this constraint entirely.
 
@@ -46,6 +46,5 @@ total runtime to a few minutes. A GPU removes this constraint entirely.
 ## Status
 
 Topics 1-8 built and validated (notebooks execute end to end on CPU).
-Topics 9-10 are guides/scripts rather than notebooks, by design —
-production deployment and a capstone design document aren't linear
+Topics 9-10 are guides/scripts rather than notebooks, by design: production deployment and a capstone design document aren't linear
 notebook exercises.

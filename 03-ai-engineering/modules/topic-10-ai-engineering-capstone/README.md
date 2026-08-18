@@ -1,7 +1,7 @@
 # Topic 10: AI Engineering Capstone
 
 Take an open-weight model and design a **production serving solution**
-for a defined workload — the engineering counterpart to Applied AI's
+for a defined workload, the engineering counterpart to Applied AI's
 capstone, focused on the model and inference stack rather than the
 application layer.
 
@@ -12,7 +12,7 @@ A design document plus supporting calculations/code, covering:
 ### 1. Model Selection, Precision, Quantisation, and Hardware Requirements
 
 - Which open-weight model, and why (size vs. capability for your
-  workload — Topic 3's architecture inspection is your toolkit here).
+  workload, Topic 3's architecture inspection is your toolkit here).
 - What precision/quantization you'd deploy at (Topic 6) and the
   quality/memory trade-off you're accepting.
 - The hardware this implies: GPU memory needed for weights at your
@@ -22,7 +22,7 @@ A design document plus supporting calculations/code, covering:
 
 - Using Topic 7's formula, calculate KV cache memory at your expected
   sequence lengths and target concurrency.
-- State your batching strategy (Topic 8) and why — static batching may
+- State your batching strategy (Topic 8) and why, static batching may
   be fine for a low-traffic internal tool; continuous batching matters
   once you have real concurrent load.
 
@@ -37,7 +37,7 @@ A design document plus supporting calculations/code, covering:
 
 ## Suggested workloads to design for
 
-Pick one (or propose your own) — the right answer to every question
+Pick one (or propose your own), the right answer to every question
 above changes significantly depending on which you choose:
 
 - **A real-time chat assistant**: low latency (fast TTFT) matters most;
@@ -51,8 +51,7 @@ above changes significantly depending on which you choose:
 
 The practical's explicit ask: **explain the reasoning**, not just state
 conclusions. For each major decision (model size, precision, batching
-strategy, hardware), be ready to answer "what would change your mind?"
-— what different workload characteristics would have led you to a
+strategy, hardware), be ready to answer "what would change your mind?", what different workload characteristics would have led you to a
 different choice. This is the question that distinguishes genuine
 engineering judgment from a checklist.
 
@@ -60,6 +59,6 @@ engineering judgment from a checklist.
 
 Live session: present your design document, and be ready to defend one
 specific number (a KV cache calculation, a cost estimate, a latency
-target) under questioning — this level's culmination test isn't whether
+target) under questioning. This level's culmination test isn't whether
 your project runs, it's whether you understand *why* the engineering
 choices you made were the right ones for the workload you chose.

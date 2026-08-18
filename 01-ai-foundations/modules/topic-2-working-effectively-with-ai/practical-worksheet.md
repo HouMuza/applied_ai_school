@@ -1,6 +1,6 @@
 # Practical: Build a Repeatable AI-Assisted Workflow
 
-Take a difficult, real task from your work or studies — something you'd
+Take a difficult, real task from your work or studies, something you'd
 actually redo more than once, not a one-off question.
 
 ## Step 1: Write the task down properly
@@ -26,7 +26,7 @@ you're comfortable with it). Run it again.
 
 ## Step 4: Turn it into a template
 
-Rewrite your working prompt as a **template** — the parts that stay the
+Rewrite your working prompt as a **template**: the parts that stay the
 same every time, with clear blanks for the parts that change. Test it
 once on a second, different real input to confirm it still holds up.
 

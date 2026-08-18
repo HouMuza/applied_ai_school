@@ -2,8 +2,7 @@
 
 *From using AI to engineering it.*
 
-Course code and materials for Applied AI School's live cohort pathway —
-three levels, each building on the last.
+Course code and materials for Applied AI School's live cohort pathway, three levels, each building on the last.
 
 ```
 AI Foundations  ->  Applied AI     ->  AI Engineering
@@ -14,7 +13,7 @@ Use AI              Build with AI      Engineer AI
 
 | Folder | Level | Focus |
 |---|---|---|
-| [`01-ai-foundations/`](01-ai-foundations/) | AI Foundations | Understanding modern AI and using AI tools effectively, safely, and responsibly. No coding — lesson guides and worksheets. |
+| [`01-ai-foundations/`](01-ai-foundations/) | AI Foundations | Understanding modern AI and using AI tools effectively, safely, and responsibly. No coding, lesson guides and worksheets. |
 | [`02-applied-ai/`](02-applied-ai/) | Applied AI | Building AI applications with Python, APIs, embeddings, vector search, RAG, agents, and evaluation. |
 | [`03-ai-engineering/`](03-ai-engineering/) | AI Engineering | Deep learning, PyTorch, transformers, training and fine-tuning, inference, quantisation, KV caching, batching, model serving, and deployment. |
 
@@ -44,7 +43,7 @@ needs no environment at all.
 - **AI Engineering**: Topics 1-10 built; Topics 1-4 and 6-8 execute end
   to end. Topic 5 (fine-tuning) was validated by direct script
   execution through a full training run (correct LoRA setup, loss
-  decreasing over all 6 epochs) — the automated notebook-execution
+  decreasing over all 6 epochs). The automated notebook-execution
   check for this one topic hits an environment-specific hang between
   `peft` and the headless Jupyter kernel used for validation here, so
   its `.ipynb` has no pre-run cell outputs; the code itself is verified

@@ -1,7 +1,7 @@
 # Practical: Redesign a Real Process With AI
 
 Pick one real, recurring process from your work, studies, or a business
-you're involved in — something with more than one step.
+you're involved in, something with more than one step.
 
 ## Step 1: Map the process as it exists today
 
@@ -26,7 +26,7 @@ the output is to verify.
 
 ## Step 4: Draw the new process
 
-Sketch the redesigned workflow — the same steps, but now marked with
+Sketch the redesigned workflow, the same steps, but now marked with
 where AI helps, where a human checks, and where nothing changes.
 
 ## Bring to the live session

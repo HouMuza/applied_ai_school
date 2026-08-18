@@ -11,7 +11,7 @@ For each assistant you tried, fill this in:
 
 **Assistant name:**
 
-**How the answers differed** — not just in wording, but in what they
+**How the answers differed**: not just in wording, but in what they
 got right, wrong, or left out:
 
 **A specific, checkable claim from the answer** (a fact, date, or
